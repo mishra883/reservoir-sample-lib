@@ -1,6 +1,6 @@
 [project]
 name = "reservoir-sample-lib"
-version = "0.1.0"
+version = "0.1.1"
 description = "Picks up to k items evenly from an iterable of unknown length in one pass."
 requires-python = ">=3.10"
 dependencies = []
