@@ -53,3 +53,10 @@ produce different samples.  If you need a reproducible sample, pass a `seed`.
   streams.  Use `add()` directly if you want to accumulate across calls.
 - The reservoir is a list, so iteration order is the order in which items were
   retained, not the order of the stream.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
